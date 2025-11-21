@@ -1,0 +1,24 @@
+# Core dependencies (if you need any)
+# requests>=2.31.0
+# pandas>=2.1.0
+# numpy>=1.24.0
+
+# Testing dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+
+# Game dependencies
+pygame>=2.5.0
+
+# Code formatting and quality tools
+black>=23.7.0
+isort>=5.12.0
+flake8>=6.0.0
+pre-commit>=3.5.0
+
+# Development dependencies (uncomment as needed)
+# mypy>=1.5.0
+
+# Example: if you want to make HTTP requests, uncomment:
+# requests>=2.31.0
